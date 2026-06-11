@@ -182,15 +182,3 @@ Rebuild after any change.
 | `dotnet` command not found | .NET 8 SDK not installed or not on PATH — re-install from microsoft.com |
 
 ---
-
-## Migrating from the Old Worker Service
-
-If your old app was installed as a Windows Service, remove it first:
-
-```powershell
-# Run as Administrator
-sc stop ProxyAutomationService
-sc delete ProxyAutomationService
-```
-
-Then install the new tray app via one of the auto-start methods above.
