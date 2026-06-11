@@ -183,14 +183,3 @@ Rebuild after any change.
 
 ---
 
-## Migrating from the Old Worker Service
-
-If your old app was installed as a Windows Service, remove it first:
-
-```powershell
-# Run as Administrator
-sc stop ProxyAutomationService
-sc delete ProxyAutomationService
-```
-
-Then install the new tray app via one of the auto-start methods above.
