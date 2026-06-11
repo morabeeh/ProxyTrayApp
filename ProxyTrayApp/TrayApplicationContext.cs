@@ -225,6 +225,7 @@ namespace ProxyTrayApp
                 _trayIcon.Dispose();
             }
             base.Dispose(disposing);
+
         }
     }
 }
